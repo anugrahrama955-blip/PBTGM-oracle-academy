@@ -1,0 +1,1 @@
+double a = Math.sqrt(Math.pow(x, 5) - 6) / 4.0;

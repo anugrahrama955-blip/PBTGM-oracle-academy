@@ -1,0 +1,1 @@
+double d = Math.pow(x, 4) - Math.sqrt(6 * x - Math.pow(y, 3));

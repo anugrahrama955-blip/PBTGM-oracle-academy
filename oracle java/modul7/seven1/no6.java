@@ -1,0 +1,1 @@
+student3.updateAcademicRecord(13, 52);

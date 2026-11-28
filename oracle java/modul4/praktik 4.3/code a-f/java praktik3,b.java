@@ -1,0 +1,1 @@
+double b = Math.pow(x, y) - Math.pow(6, x);

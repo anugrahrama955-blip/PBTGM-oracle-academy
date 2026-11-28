@@ -1,0 +1,1 @@
+double e = 1.0 / (y - (1.0 / (x - Math.pow(2, y))));

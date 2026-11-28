@@ -1,0 +1,1 @@
+double c = 4 * Math.cos(z / 5.0) - Math.sin(Math.pow(x, 2));
